@@ -75,7 +75,7 @@ jobs:
             devices: xiaomi_be7000 xiaomi_be10000
             label: BE7000+BE10000
             variant: none
-            packages: "luci-app-homeproxy"
+            packages: "luci-app-flowproxy,luci-app-cf-optimizer"
           - target: ax
             board: qualcommax
             subtarget: ipq60xx
